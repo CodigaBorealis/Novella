@@ -28,4 +28,4 @@ if __name__ == "__main__":
 
     app = App()
     
-    app.mainloop()dad
+    app.mainloop()
